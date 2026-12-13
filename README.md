@@ -193,12 +193,12 @@ Currently expanding my knowledge in:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Daniel-Marttins&show_icons=true&count_private=true&bg_color=F5EEDC&title_color=6610EF&text_color=171717&icon_color=FF3F91&border_color=171717&border_radius=0" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-Marttins&layout=compact&bg_color=F5EEDC&title_color=6610EF&text_color=171717&icon_color=FF3F91&border_color=171717&border_radius=0" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=TakashiLahorry&show_icons=true&count_private=true&bg_color=F5EEDC&title_color=6610EF&text_color=171717&icon_color=FF3F91&border_color=171717&border_radius=0" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TakashiLahorry&layout=compact&bg_color=F5EEDC&title_color=6610EF&text_color=171717&icon_color=FF3F91&border_color=171717&border_radius=0" />
 
-<img src="https://streak-stats.demolab.com?user=Daniel-Marttins&background=F5EEDC&border=171717&stroke=171717&ring=6610EF&fire=FF3F91&currStreakNum=171717&currStreakLabel=6610EF&sideNums=171717&sideLabels=171717&dates=171717" />
+<img src="https://streak-stats.demolab.com?user=TakashiLahorry&background=F5EEDC&border=171717&stroke=171717&ring=6610EF&fire=FF3F91&currStreakNum=171717&currStreakLabel=6610EF&sideNums=171717&sideLabels=171717&dates=171717" />
 
-<img src="https://raw.githubusercontent.com/Daniel-Marttins/Daniel-Marttins/output/snake.svg" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/TakashiLahorry/TakashiLahorry/output/snake.svg" alt="Contribution snake" />
 
 </div>
 
