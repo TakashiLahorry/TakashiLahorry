@@ -198,8 +198,6 @@ Currently expanding my knowledge in:
 
 <img src="https://streak-stats.demolab.com?user=TakashiLahorry&background=F5EEDC&border=171717&stroke=171717&ring=6610EF&fire=FF3F91&currStreakNum=171717&currStreakLabel=6610EF&sideNums=171717&sideLabels=171717&dates=171717" />
 
-<img src="https://raw.githubusercontent.com/TakashiLahorry/TakashiLahorry/output/snake.svg" alt="Contribution snake" />
-
 </div>
 
 <br>
